@@ -1,0 +1,22 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MeeeeePower</title>
+        <sparkle:bundleIdentifier>com.meeeeeca.meeeeepower</sparkle:bundleIdentifier>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Thu, 31 Dec 2026 21:08:16 +0900</pubDate>
+            <sparkle:version>280</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[첫 테스트 버전이에요.
+]]></description>
+            <enclosure url="https://github.com/meeeeeca2/meeeeepower/releases/download/v0.1.0/MeeeeePower-0.1.0.dmg" length="4032164" type="application/octet-stream" sparkle:edSignature="CvqgD5jk0sXPAQHlSg/X724NzlmLB0ZvTHAaAsfjFVrneScZ0V3rRdwWEtAbJGRy5pG1RhbT4YUDbF3RPzpCCA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: raS1OddUCCfQO7RabE1XyF2BqGXUSLMQh7aVO10AZMn+I635leDcsbtpM60KIuqrKlAJmDeaTWRYGvPZUz7fAg==
+length: 1329
+-->
